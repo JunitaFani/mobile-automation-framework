@@ -1,0 +1,6 @@
+tcId,username,password,scenario,expectedResult
+TC-LOG-001,junita.fani98@gmail.com,Nita123@,positive,success
+TC-LOG-002,junita.fani@gmail.com,Nita123@,negative,error_email_format
+TC-LOG-003,junita.fani98@gmail.com,Nitafani123@,negative,error_password_length
+TC-LOG-007,,Password123!,edge_case,error_empty_email
+TC-LOG-009,' OR 1=1 --,anypass,security,error_invalid_credentials

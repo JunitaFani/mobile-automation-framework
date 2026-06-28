@@ -1,0 +1,18 @@
+# Maven
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Build and OS files
+*.log
+.DS_Store
+
+# Automation specific
+Evidence/
+test-output/
+*.apk
+*.ipa
+*.app
